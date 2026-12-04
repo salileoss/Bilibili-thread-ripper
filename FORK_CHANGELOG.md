@@ -8,6 +8,15 @@ Fork releases are recorded here. Original project release notes remain in [CHANG
 - Keep upstream and fork release histories separate so upstream release notes merge without recurring fork insertions.
 - Explicitly run candidate CI and publication when using the built-in GitHub token for guarded auto-merging.
 
+## [2026.12.4.1] - 2026-12-04
+
+### BTR West Coast upstream update
+
+- Integrate [upstream 2026.12.1.1](https://github.com/MrTangLuyao/Bilibili-thread-ripper/releases/tag/2026.12.1.1) (`8e7e7e6244e24076f4b50d8a699f7e8444010acb`).
+- Cache previously downloaded media in compatibility mode for backward seeks, disable peer-to-peer fetching during compatibility acceleration, and accelerate live replay segments.
+- Fix Safari Userscripts page injection and synchronize settings and playback statistics with embedded live players.
+- Preserve West Coast Auto CDN routing, saved settings, and the fork's update URLs and reviewed release workflow.
+
 ## [2026.11.15.1] - 2026-11-15
 
 ### BTR West Coast upstream update

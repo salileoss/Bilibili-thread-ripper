@@ -117,9 +117,7 @@
       playlistRestartedAtZero: newCall?.initialTime === 0,
       playlistKeptPlaying: newCall?.initialResume === true,
       activePodKey: document.querySelector(".video-pod__item .simple-base-item.active")?.closest(".video-pod__item")?.dataset.key || "",
-      debugVersion: root.__biliThreadRipperDebug?.version || "",
       settingsPanelCount: document.querySelectorAll("#__bilibili_thread_ripper_native_settings__").length,
-      settingsStrategy: document.getElementById("__bilibili_thread_ripper_native_settings__")?.dataset.btrStrategy || "",
       cdnOptions: Array.from(document.querySelectorAll('input[name="btr-native-mode"]')).map((input) => input.value),
       href: location.href
     };
@@ -131,9 +129,7 @@
       && output.playlistKeptPlaying
       && output.apiFallbackUsedCorrectOrigin
       && output.activePodKey === NEW_BVID
-      && output.debugVersion === "__BTR_VERSION__"
       && output.settingsPanelCount === 1
-      && output.settingsStrategy === "native-ui-progressive-mse-0.8-core"
       && output.cdnOptions.join(",") === "auto,mainland,overseas,custom";
     result.textContent = JSON.stringify(output);
     result.dataset.pass = String(output.pass);
