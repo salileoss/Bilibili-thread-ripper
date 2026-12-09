@@ -8,6 +8,14 @@ Fork releases are recorded here. Original project release notes remain in [CHANG
 - Keep upstream and fork release histories separate so upstream release notes merge without recurring fork insertions.
 - Explicitly run candidate CI and publication when using the built-in GitHub token for guarded auto-merging.
 
+## [2026.12.9.1] - 2026-12-09
+
+### BTR West Coast upstream update
+
+- Integrate [upstream 2026.12.9.1](https://github.com/MrTangLuyao/Bilibili-thread-ripper/releases/tag/2026.12.9.1) (4509919cced95b22bfb79cad36e70f1647fe005f).
+- Switch manual and automatic video quality in full takeover while keeping the audio track and playback position. Smooth switching is enabled by default and can be disabled in Advanced settings.
+- Preserve West Coast Auto CDN routing, saved settings, and optional progressive appending.
+
 ## [2026.12.4.1] - 2026-12-04
 
 ### BTR West Coast upstream update
